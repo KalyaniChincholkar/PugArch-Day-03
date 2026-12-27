@@ -1,0 +1,17 @@
+facility_id,location,cleanliness_score,odor_score,waste_level,water_availability,footfall,complaints,inspection_date
+F001,Akola,85.0,3,Low,Yes,120,2,2026-01-05
+F002,Pune,72.0,6,Medium,Yes,200,5,2026-01-07
+F003,Nagpur,90.0,2,Low,Yes,150,1,2026-01-09
+F004,Mumbai,45.0,9,High,No,350,12,2026-01-11
+F005,Akola,78.0,5,Medium,Yes,100,3,2026-01-13
+F006,Pune,88.0,3,Low,Yes,250,2,2026-01-15
+F007,Nagpur,65.0,7,High,No,180,8,2026-01-17
+F008,Mumbai,92.0,2,Low,Yes,400,1,2026-01-19
+F009,Akola,80.0,4,Medium,Yes,130,3,2026-01-21
+F010,Pune,75.0,5,Medium,Yes,220,4,2026-01-23
+F011,Nagpur,95.0,1,Low,Yes,160,0,2026-01-25
+F012,Mumbai,30.0,10,High,No,500,20,2026-01-27
+F013,Akola,82.0,4,Medium,Yes,140,3,2026-01-29
+F014,Pune,77.5625,6,Medium,Yes,230,5,2026-02-01
+F015,Nagpur,70.0,6,High,No,190,7,2026-02-03
+F016,Mumbai,89.0,3,Low,Yes,420,2,2026-02-05
